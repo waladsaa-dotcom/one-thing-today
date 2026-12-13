@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Thing Today — خلّي كل يوم مش صفر | نزّل التطبيق</title>
+<meta name="description" content="تطبيق One Thing Today: حاجة واحدة كل يوم، تكتبها في خمس ثواني، والسلسلة تزيد. نزّل آخر نسخة APK مجانًا لأندرويد، مع خطوات التثبيت بالتفصيل.">
+<link rel="canonical" href="https://waladsaa-dotcom.github.io/one-thing-today/">
+<meta name="theme-color" content="#F37B38">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Ziad Walid">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="One Thing Today">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://waladsaa-dotcom.github.io/one-thing-today/">
+<meta property="og:title" content="One Thing Today — خلّي كل يوم مش صفر">
+<meta property="og:description" content="حاجة واحدة كل يوم. خمس ثواني. والسلسلة تزيد. نزّل التطبيق مجانًا لأندرويد.">
+<meta property="og:image" content="https://waladsaa-dotcom.github.io/one-thing-today/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="One Thing Today — خلّي كل يوم مش صفر">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="One Thing Today — خلّي كل يوم مش صفر">
+<meta name="twitter:description" content="حاجة واحدة كل يوم. خمس ثواني. والسلسلة تزيد. نزّل التطبيق مجانًا لأندرويد.">
+<meta name="twitter:image" content="https://waladsaa-dotcom.github.io/one-thing-today/img/og.png">
+
+<link rel="icon" href="img/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "One Thing Today",
+  "alternateName": "ون ثينج توداي",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Android 5.0 and up",
+  "softwareVersion": "9.26",
+  "fileSize": "9.3MB",
+  "inLanguage": "ar",
+  "url": "https://waladsaa-dotcom.github.io/one-thing-today/",
+  "downloadUrl": "https://waladsaa-dotcom.github.io/system/apps/one-thing-today-9.26.apk",
+  "image": "https://waladsaa-dotcom.github.io/one-thing-today/img/og.png",
+  "description": "تطبيق أندرويد بيسجّل حاجة واحدة كل يوم في خمس ثواني، وبيزيد سلسلة الأيام، والأرشيف بيحفظ كل اللي عملته.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EGP" },
+  "author": { "@type": "Person", "name": "Ziad Walid" }
+}
+</script>
+
+<style>
+  :root{
+    --orange:#F37B38; --orange-deep:#DE6520; --orange-soft:#FFF3EA;
+    --green:#28812F; --ink:#17181C; --muted:#5F646D; --line:#EDE8E3;
+    --bg:#FFFFFF; --cream:#FFFBF7; --radius:22px;
+    --font:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.75;
+       -webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+      border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:12px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:17px;letter-spacing:.2px}
+  .brand img{width:36px;height:36px;border-radius:50%}
+  nav .spacer{flex:1}
+  nav a.link{font-size:14px;color:var(--muted);text-decoration:none;margin-inline-end:14px}
+  nav a.link:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;
+       font-weight:800;border-radius:999px;border:0;cursor:pointer;font-family:var(--font);
+       transition:transform .12s ease, box-shadow .12s ease}
+  .btn:active{transform:translateY(1px)}
+  .btn-main{background:var(--orange);color:#fff;padding:15px 30px;font-size:17px;
+            box-shadow:0 10px 26px rgba(243,123,56,.32)}
+  .btn-main:hover{background:var(--orange-deep);box-shadow:0 12px 30px rgba(222,101,32,.36)}
+  .btn-sm{padding:10px 18px;font-size:14px;background:var(--ink);color:#fff}
+  .btn-ghost{padding:14px 26px;font-size:16px;background:#fff;color:var(--ink);
+             border:1.5px solid var(--line);font-weight:700}
+  .btn-wa{background:#25D366;color:#fff;padding:15px 28px;font-size:16px;
+          box-shadow:0 10px 24px rgba(37,211,102,.28)}
+  .btn-wa:hover{background:#1EBE5A}
+
+  /* hero */
+  header.hero{background:linear-gradient(180deg,var(--cream) 0%,#fff 78%);padding:56px 0 20px}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+  .kicker{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+          border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;color:var(--muted)}
+  .kicker i{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block}
+  h1{font-size:clamp(34px,5.2vw,54px);line-height:1.2;margin:18px 0 14px;font-weight:900;letter-spacing:-.5px}
+  h1 span{color:var(--orange)}
+  .lead{font-size:18px;color:var(--muted);max-width:520px;margin:0 0 26px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .meta{margin-top:18px;font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 16px}
+  .meta span{display:inline-flex;align-items:center;gap:6px}
+  .meta b{color:var(--ink);font-weight:700}
+  .hero-art{display:flex;justify-content:center}
+  .hero-art img{width:min(300px,74vw);filter:drop-shadow(0 24px 40px rgba(243,123,56,.28))}
+
+  /* screens */
+  section{padding:64px 0}
+  .sec-head{text-align:center;max-width:620px;margin:0 auto 40px}
+  .sec-head h2{font-size:clamp(25px,3.4vw,34px);margin:0 0 10px;font-weight:900;letter-spacing:-.3px}
+  .sec-head p{margin:0;color:var(--muted);font-size:16px}
+  .screens{display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+  .phone{width:236px;border-radius:34px;background:#0E0F12;padding:9px;
+         box-shadow:0 22px 50px rgba(23,24,28,.18)}
+  .phone img{width:100%;display:block;border-radius:26px}
+  .screens-note{text-align:center;color:var(--muted);font-size:13px;margin-top:18px}
+
+  /* features */
+  .features{background:var(--cream)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .card .ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+             background:var(--orange-soft);font-size:21px;margin-bottom:12px}
+  .card h3{margin:0 0 6px;font-size:17.5px;font-weight:800}
+  .card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.7}
+
+  /* steps */
+  .steps{max-width:760px;margin:0 auto;counter-reset:s}
+  .step{display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+  .step:last-child{border-bottom:0}
+  .step .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;
+           display:grid;place-items:center;font-weight:800;font-size:15px}
+  .step .t{font-size:15.5px}
+  .step .t b{display:block;font-size:16px;margin-bottom:2px;font-weight:800}
+  .note{max-width:760px;margin:24px auto 0;background:var(--orange-soft);border:1px solid #F8D9C2;
+        border-radius:16px;padding:16px 18px;font-size:14.5px;color:#6B3B1C}
+  .note b{color:#4E2A11}
+
+  /* faq */
+  details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 20px;margin-bottom:10px}
+  details[open]{border-color:#F6D3B8}
+  summary{cursor:pointer;font-weight:800;font-size:15.5px;padding:14px 0;list-style:none;
+          display:flex;justify-content:space-between;align-items:center;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--orange);font-size:22px;font-weight:700;line-height:1}
+  details[open] summary::after{content:"−"}
+  details p{margin:0 0 16px;color:var(--muted);font-size:14.5px}
+  .faq{max-width:760px;margin:0 auto}
+
+  /* share */
+  .share{background:var(--ink);color:#fff;border-radius:28px;padding:44px 30px;text-align:center}
+  .share h2{font-size:clamp(23px,3vw,30px);margin:0 0 8px;font-weight:900}
+  .share p{color:#B9BCC4;margin:0 0 24px;font-size:15.5px}
+  .share .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .copy{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.18);
+        padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;
+        font-family:var(--font)}
+  .copy:hover{background:rgba(255,255,255,.16)}
+
+  footer{padding:36px 0 48px;color:var(--muted);font-size:13.5px;text-align:center}
+  footer a{color:var(--muted)}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);
+         background:var(--ink);color:#fff;padding:11px 20px;border-radius:999px;font-size:14px;
+         opacity:0;pointer-events:none;transition:.25s;z-index:50}
+  .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;text-align:center}
+    .lead{margin-inline:auto}
+    .cta-row,.meta{justify-content:center}
+    .hero-art{order:-1}
+    .hero-art img{width:190px}
+    .grid{grid-template-columns:1fr 1fr}
+    nav a.link{display:none}
+  }
+  @media(max-width:560px){
+    section{padding:46px 0}
+    .grid{grid-template-columns:1fr}
+    .phone{width:238px}
+    .btn-main,.btn-ghost,.btn-wa{width:100%}
+    .cta-row{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand"><img src="img/icon-192.png" alt="One Thing Today"> One Thing Today</div>
+    <div class="spacer"></div>
+    <a class="link" href="#how">إزاي تنزّله</a>
+    <a class="link" href="#faq">أسئلة</a>
+    <a class="btn btn-sm" href="https://waladsaa-dotcom.github.io/system/apps/one-thing-today-9.26.apk" download>نزّل التطبيق</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker"><i></i> مجاني · أندرويد · نسخة 9.26</span>
+      <h1>خلّي كل يوم <span>مش صفر</span></h1>
+      <p class="lead">
+        حاجة واحدة كل يوم. تكتبها في خمس ثواني، تعملها، والسلسلة تزيد.
+        مفيش قوايم طويلة، ومفيش ضغط، ومفيش «يوم ضاع».
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-main" href="https://waladsaa-dotcom.github.io/system/apps/one-thing-today-9.26.apk" download>
+          ⬇ نزّل التطبيق (APK)
+        </a>
+        <a class="btn btn-ghost" href="#how">إزاي أثبّته؟</a>
+      </div>
+      <div class="meta">
+        <span><b>9.3 ميجا</b></span>
+        <span>أندرويد <b>5.0</b> وأحدث</span>
+        <span>بيدعم <b>العربي</b></span>
+        <span><b>مجاني</b></span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="img/icon-192.png" alt="أيقونة تطبيق One Thing Today">
+    </div>
+  </div>
+</header>
+
+<section id="screens">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>شكل التطبيق من جوه</h2>
+      <p>شاشة واحدة تكتب فيها حاجتك، وسلسلة بتكبر كل يوم تعمل فيه حاجة.</p>
+    </div>
+    <div class="screens">
+      <div class="phone"><img src="img/screen-1.png" alt="شاشة النهاردة: إيه الشيء الواحد النهاردة؟" loading="lazy"></div>
+      <div class="phone"><img src="img/screen-2.png" alt="شاشة السلسلة: سلسلة أيام وشهر برتقالي" loading="lazy"></div>
+      <div class="phone"><img src="img/screen-3.png" alt="شاشة المجتمع: حاجة واحدة لكل واحد من اللي بتتابعهم" loading="lazy"></div>
+    </div>
+    <p class="screens-note">الشاشات دي معاينة من تصميم التطبيق.</p>
+  </div>
+</section>
+
+<section class="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>إيه اللي جواه</h2>
+      <p>كل حاجة حوالين فكرة واحدة: إنك تعمل حاجة النهاردة.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#DE6520" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L18.5 9.5a2.9 2.9 0 0 0-4.1-4.1L4 16z"/><path d="M13.8 6.2l4 4"/></svg></div>
+        <h3>حاجة واحدة في اليوم</h3>
+        <p>يسألك: «إيه الشيء الواحد النهاردة؟» تكتبه أو تسجّله بصوتك. بوست واحد في اليوم، مش عشرين.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#DE6520" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c3.3 4 5.4 6.1 5.4 9.4A5.4 5.4 0 0 1 12 18.3a5.4 5.4 0 0 1-5.4-5.4c0-1.6.7-2.6 1.7-3.9.3 1.5 1 2.4 2 2.4 1.6 0 2.1-2 1.2-4.3z"/></svg></div>
+        <h3>سلسلة الأيام</h3>
+        <p>كل يوم تعمله بيزيد السلسلة، والشهر بيتلوّن برتقالي في الأيام اللي مش صفر.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#DE6520" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.4" y="4.4" width="17.2" height="4.1" rx="1.3"/><path d="M5.2 8.5V19a1.6 1.6 0 0 0 1.6 1.6h10.4A1.6 1.6 0 0 0 18.8 19V8.5"/><path d="M10 12.6h4"/></svg></div>
+        <h3>الأرشيف</h3>
+        <p>أمس بيتنقل لوحده للأرشيف، فبروفايلك يبقى سجل حقيقي بكل حاجة عملتها.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#DE6520" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.8a7 7 0 0 1-7 7H9l-4 3v-4.4A7 7 0 0 1 6.4 4.8h6.6a7 7 0 0 1 7 7z"/><path d="M10.4 9.9a1.8 1.8 0 1 1 2.7 1.6c-.6.4-.9.8-.9 1.5"/><circle cx="12.2" cy="15.6" r=".65" fill="#DE6520" stroke="none"/></svg></div>
+        <h3>سؤال النهاردة</h3>
+        <p>سؤال واحد لكل الناس كل يوم، وتشوف الناس ردّت إيه عليه.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#DE6520" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.2" cy="8.4" r="3.2"/><path d="M3.2 19.6c.9-3.1 3.2-4.5 6-4.5s5.1 1.4 6 4.5"/><path d="M15.8 5.5a3.2 3.2 0 0 1 .2 5.9"/><path d="M17.2 15.3c1.9.6 3.1 1.9 3.4 3.9"/></svg></div>
+        <h3>المجتمع</h3>
+        <p>تشوف حاجة صحابك الواحدة وتشجعهم، من غير أرقام محرجة ومن غير مقارنات.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#DE6520" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 3.6L3.4 10.3l6.2 2.4 2.4 6.1z"/><path d="M20.6 3.6L9.6 12.7"/></svg></div>
+        <h3>شات ومجموعات</h3>
+        <p>رسايل وستوريكس، ومجموعة صف كاملة بلينك دعوة تبعته لأصحابك.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>إزاي تنزّله وتثبّته</h2>
+      <p>التطبيق مش على بلاي ستور، فبتنزّله من هنا على طول. ست خطوات ومش هياخد دقيقة.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div class="t"><b>دوس «نزّل التطبيق»</b>واتأكد إنك فاتح اللينك من الموبايل نفسه.</div></div>
+      <div class="step"><div class="n">2</div><div class="t"><b>لو كروم حذّرك من الملف</b>اضغط «تنزيل على أي حال». التحذير ده بيظهر مع أي ملف APK مش من المتجر.</div></div>
+      <div class="step"><div class="n">3</div><div class="t"><b>افتح الملف</b>من الإشعار اللي فوق، أو من مجلد «التنزيلات» في تليفونك.</div></div>
+      <div class="step"><div class="n">4</div><div class="t"><b>اسمح بالتثبيت</b>لو ظهر «التثبيت من مصادر غير معروفة»: دوس «الإعدادات» ← شغّل «السماح من المصدر ده» ← ارجع.</div></div>
+      <div class="step"><div class="n">5</div><div class="t"><b>دوس «تثبيت»</b>ولو ظهر «Play Protect» اختار «تثبيت على أي حال».</div></div>
+      <div class="step"><div class="n">6</div><div class="t"><b>افتح التطبيق وسجّل بحساب جوجل</b>واكتب أول حاجة واحدة النهاردة. خلاص.</div></div>
+    </div>
+    <div class="note">
+      <b>ملاحظة:</b> التطبيق بيطلب النت (للتسجيل والنشر والمجتمع)، والإشعارات، والمايك لو حبيت تسجّل حاجتك بصوتك.
+      التحديث بينزل فوق النسخة القديمة من غير ما بياناتك تضيع.
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>أسئلة بتتكرر</h2>
+    </div>
+    <div class="faq">
+      <details><summary>ليه مش على بلاي ستور؟</summary>
+        <p>التطبيق لسه مش منشور على المتجر، فالتنزيل بيحصل من اللينك ده مباشرة. عشان كده أندرويد بيحذّرك أول مرة، وده طبيعي.</p></details>
+      <details><summary>الملف آمن؟</summary>
+        <p>اللينك ده بيدّي نفس الملف اللي بيتنزّل من حساب المطوّر بالظبط. عشان توصل له من غير ما تسيب الصفحة دي: في آخر الصفحة في لينك لحساب المطوّر على جيت هاب.</p></details>
+      <details><summary>بياخد مساحة قد إيه؟</summary>
+        <p>حجم التنزيل 9.3 ميجا تقريبًا، وبيحتاج أندرويد 5.0 أو أحدث.</p></details>
+      <details><summary>إزاي أعمله تحديث بعدين؟</summary>
+        <p>نزّل آخر نسخة من نفس الصفحة دي وثبّتها فوق القديمة. مش محتاج تمسح التطبيق ولا تسجّل من الأول.</p></details>
+      <details><summary>محتاج نت على طول؟</summary>
+        <p>التسجيل والنشر والمجتمع محتاجين نت. اللي بتكتبه بيتحفظ على تليفونك وبينزل لوحده أول ما النت يرجع.</p></details>
+      <details><summary>بيدعم العربي؟</summary>
+        <p>أيوه، التطبيق عربي في الأساس، وفيه زرار يخليه إنجليزي لو حبيت.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="share">
+      <h2>ابعتها لصحابك</h2>
+      <p>لو حد من صحابك بيقول «النهاردة عدّى من غير ما أعمل حاجة»، ابعتله اللينك.</p>
+      <div class="row">
+        <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">شارك على واتساب</a>
+        <button class="copy" id="copyBtn" type="button">انسخ اللينك</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>One Thing Today · خلّي كل يوم مش صفر</p>
+    <p><a href="https://github.com/waladsaa-dotcom" target="_blank" rel="noopener">حساب المطوّر على جيت هاب</a> · <a href="https://waladsaa-dotcom.github.io/system/apps/one-thing-today-9.26.apk" download>تحميل مباشر (APK)</a></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast">اتنسخ ✓</div>
+
+<script>
+  var PAGE = "https://waladsaa-dotcom.github.io/one-thing-today/";
+  var MSG = "جرّب One Thing Today: حاجة واحدة كل يوم، خمس ثواني، والسلسلة تزيد. نزّله من هنا: ";
+  var wa = document.getElementById("waBtn");
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(MSG + PAGE);
+  document.getElementById("copyBtn").addEventListener("click", function () {
+    var done = function () {
+      var t = document.getElementById("toast");
+      t.classList.add("on");
+      setTimeout(function () { t.classList.remove("on"); }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(PAGE).then(done, done);
+    } else {
+      var i = document.createElement("input");
+      i.value = PAGE; document.body.appendChild(i); i.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(i); done();
+    }
+  });
+</script>
+</body>
+</html>
