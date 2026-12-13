@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waladsaa-dotcom.github.io/one-thing-today/sitemap.xml
