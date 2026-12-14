@@ -4,7 +4,7 @@
 
 - الصفحة: https://waladsaa-dotcom.github.io/one-thing-today/
 - ملفات التطبيق (APK) بتترفع في ريبو `waladsaa-dotcom/system` تحت مجلد `apps/`
-- اللينك الحالي: `https://waladsaa-dotcom.github.io/system/apps/one-thing-today-9.28.apk`
+- اللينك الحالي: `https://waladsaa-dotcom.github.io/system/apps/one-thing-today-9.29.apk`
 
 ## لما تنزل نسخة جديدة
 
